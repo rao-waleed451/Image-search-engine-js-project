@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: rgb(38, 38, 90);
+    color: white;
+}
+h1{
+    font-size: 27px;
+    font-weight: 800;
+    margin: 80px auto 50px;
+    text-align: center;
+}
+#searchForm{
+         margin: auto;
+         width: 90%;
+         max-width: 600px;
+         height: 80px;
+         background-color: rgb(113, 113, 202);
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         border-radius: 8px;
+
+         & .searchBox{
+    flex: 1;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: white;
+    padding: 2rem;
+}
+.searchBox::placeholder{
+    color: rgb(190, 184, 184);
+}
+
+      & button{
+        height: 100%;
+        background-color: rgb(224, 39, 39);
+        border-top-right-radius: 8px;
+        border-bottom-right-radius: 8px;
+        padding: 0 3rem;
+        color: white;
+        font-weight: 700;
+        font-size: 1rem;
+      }
+
+}
+.moreBtn{
+    width: fit-content;
+    margin: auto;
+    margin-top: 2rem;
+    display: none;
+
+    & .show-more-btn{
+     background-color: rgb(224, 39, 39);
+        border-radius: .8rem;
+        padding: 1rem 2rem;
+         color: white;
+        font-weight: 700;
+        font-size: 1rem;
+        cursor: pointer;
+        
+        
+}
+
+}
+.search-results{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    margin: 40px 30px 20px;
+    
+}
+.search-results img{
+ object-fit: cover;
+ height: 220px;
+ width: 100%;
+ background-position: center;
+ border-radius: 8px;
+ 
+
+}
+.afterBtn{
+    background-color: rgb(224, 39, 39);
+        border-radius: .8rem;
+        padding: 1rem 2rem;
+         color: white;
+        font-weight: 700;
+        font-size: 1rem;
+        cursor: pointer;
+        display: none;
+}
